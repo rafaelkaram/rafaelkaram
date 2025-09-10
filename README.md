@@ -1,6 +1,6 @@
 ### Olá! Eu sou o Rafael Karam 👋
 ## Sobre
-Tenho 25 anos, sou formado em Análise e Desenvolvimento de Sistemas pela UFPR. Conto com 3 anos de experiência com programação e trabalho atualmente no desenvolvimento de aplicações web Full Stack com metodologias ágeis. Possuo excelentes habilidades de comunicação e trabalho bem em equipe. Estou constantemente buscando novos desafios e oportunidades para evoluir como desenvolvedor.
+Tenho 25 anos, sou formado em Análise e Desenvolvimento de Sistemas pela UFPR. Conto com 5 anos de experiência com programação e trabalho atualmente no desenvolvimento de aplicações web Full Stack com metodologias ágeis. Possuo excelentes habilidades de comunicação e trabalho bem em equipe. Estou constantemente buscando novos desafios e oportunidades para evoluir como desenvolvedor.
 
 ##
 
