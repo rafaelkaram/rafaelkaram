@@ -43,11 +43,9 @@ A prototype, built on a simulated ESP32, that tracks ambient noise and estimates
 
 ## Technologies I work with
 
-- **Android:** Kotlin, Jetpack Compose, Hilt, Room
-- **iOS:** Swift, UIKit
-- **TV:** Google Cast (CAF), TypeScript
-- **Web and backend:** React, Next.js, Vue.js, NestJS, Prisma, PostgreSQL
-- **Cross-platform:** Flutter, React Native
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Android: Kotlin, Compose, Hilt, Room. iOS: Swift, UIKit. TV: Google Cast, TypeScript. Web: React, Next.js, Vue.js. Backend: NestJS, Prisma, PostgreSQL. Hybrid: Flutter, React Native.">
+</p>
 
 ## Education
 
