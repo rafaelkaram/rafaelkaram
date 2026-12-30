@@ -1,29 +1,55 @@
-### Olá! Eu sou o Rafael Karam 👋
-## Sobre
-Tenho 25 anos, sou formado em Análise e Desenvolvimento de Sistemas pela UFPR. Conto com 5 anos de experiência com programação e trabalho atualmente no desenvolvimento de aplicações web Full Stack com metodologias ágeis. Possuo excelentes habilidades de comunicação e trabalho bem em equipe. Estou constantemente buscando novos desafios e oportunidades para evoluir como desenvolvedor.
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Rafael Karam. Android, iOS and TV. The same video playing in sync on a TV, an iPhone and an Android phone.">
+</p>
 
-##
+<p align="center">
+  <a href="https://www.linkedin.com/in/rafael-henrique-karam/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/skopustech">Skopus</a> &nbsp;·&nbsp;
+  <a href="https://github.com/rafaelkaram?tab=repositories">Repositories</a>
+</p>
 
-<div>
-  <img  height="180em" src="https://github-readme-stats.vercel.app/api?username=rafaelkaram&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img  height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelkaram&layout=compact&langs_count=16&theme=dracula"/>
-</div>
+## Hi, I'm Rafael
 
+I'm a senior developer at **Watch**, in Curitiba, Brazil. I work on our streaming apps for **Android and iOS**, and on the receiver that puts the video on the TV through **Chromecast**.
 
-##
+I joined in 2023 on the web side and built the first version of the Android app around a WebView. Later I helped rebuild it in native Kotlin: one codebase serving several brands, with its own design system of more than 30 Compose components.
 
-## Tecnologias que eu utilizo
+I also run the technical side of **[Skopus](https://github.com/skopustech)**, which makes software for small business operations.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafael-Js"  src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img align="center" alt="Rafael-Ts"  src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-  <img align="center" alt="Rafael-Kt"  src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=Kotlin&logoColor=white">
-  <img align="center" alt="Rafael-Vue"  src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D">
-  <img align="center" alt="Rafael-React"  src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img align="center" alt="Rafael-Html"  src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img align="center" alt="Rafael-Css"  src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img align="center" alt="Rafael-Csharp"  src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
-</div>
+## Public projects
 
+### [CineIA](https://github.com/rafaelkaram/cine-ia)
+A mobile app that suggests movies and series based on how you describe your mood.
 
+**React Native · Expo · TypeScript · Gemini**
 
+### [livelo-alertas](https://github.com/rafaelkaram/livelo-alertas)
+Works out how much each Livelo loyalty promotion really gives back in points, and messages me on Telegram only when it's worth it.
+
+**TypeScript · GitHub Actions · Telegram**
+
+### [EcoVoz](https://github.com/rafaelkaram/ecovoz-iot)
+A prototype, built on a simulated ESP32, that tracks ambient noise and estimates accumulated vocal fatigue. Postgraduate project.
+
+**C++ · MQTT · Node.js**
+
+## Also building, in private repos
+
+- Practice management for speech therapists
+- A flight price monitor
+- A Bible reading and study app
+- A family tree
+- Household finances
+
+## Technologies I work with
+
+- **Android:** Kotlin, Jetpack Compose, Hilt, Room
+- **iOS:** Swift, UIKit
+- **TV:** Google Cast (CAF), TypeScript
+- **Web and backend:** React, Next.js, Vue.js, NestJS, Prisma, PostgreSQL
+- **Cross-platform:** Flutter, React Native
+
+## Education
+
+- Postgraduate specialization in mobile development, UTFPR
+- Systems Analysis and Development, UFPR
